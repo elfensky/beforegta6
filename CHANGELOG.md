@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.0] - 2026-11-29
+
+The final release. The project is closed, and the site stays online as a finished archive.
+
+- Remove AdSense: no Google ad code, no `google-adsense-account` meta tag, no `ads.txt`, and no Ads section on the privacy page.
+- Release the last three held cards: `gta5-farewell-drive`, `sex-2` and `durian-condom`. The farewell drive gets a public-domain photo in place of a screenshot with Rockstar material.
+- Add the last post-launch cards.
+
 ## [0.0.4] - 2026-11-23
 
 - Replace the favicon with a bold VI mark in the site's pink-to-orange gradient.

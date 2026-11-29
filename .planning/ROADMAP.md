@@ -10,9 +10,9 @@ This repo owns this plan. Phase structure follows Andrei's own frame (2026-11-15
 
 ## Current execution order
 
-Latest direction, 18 November: the final TikTok attempt is complete. Andrei published the [16.7-second video](https://www.tiktok.com/@elfensky/video/7709427620697378070) on 2026-11-18 and reported it himself.
-Keep the website live. The “meme became homework” draft stays unpublished. The older promotion calendar is superseded.
-Active project work stops unless Andrei decides otherwise.
+**Closed on 2026-11-29.** AdSense refused the site for "Low value content", and Andrei dropped AdSense the same day.
+The final update removed the ad code, released the three held cards and added the last post-launch cards. The site stays
+online as a finished archive. The idea continues in Pastspan. Design: `docs/superpowers/specs/2026-11-29-final-update-and-close-design.md`.
 
 Andrei confirmed these three goals and their order on 2026-11-17. This order takes priority over the original calendar below.
 
@@ -20,17 +20,17 @@ Andrei confirmed these three goals and their order on 2026-11-17. This order tak
 |---|---|---|
 | 1 | Create the local Tinder-like Yes/No tool and sort the items. | **Done.** The tool and manual sort are complete. Choices and notes are saved. |
 | 2 | Update staging and production with the completed selection. | **Done.** All 46 images are complete. PRs #29 and #30 are merged. Both environments match all 206 selected pages, 192 card rows, and 18 milestones. |
-| 3 | Prepare promotion drafts, obtain moderator approval, and support Andrei's manual publication. | **In progress.** The [X post](https://x.com/elfensky/status/2122730891772391740) is verified. Requests to r/GTAVI, r/GTA6, r/GTA, and r/videogames await approval. The final TikTok video was [published](https://www.tiktok.com/@elfensky/video/7709427620697378070) on 2026-11-18 and reported by Andrei. Further posts remain manual. r/gaming remains closed; r/SideProject is excluded. |
+| 3 | Prepare promotion drafts, obtain moderator approval, and support Andrei's manual publication. | **Closed (2026-11-29).** Andrei published the [X post](https://x.com/elfensky/status/2122730891772391740) and the [TikTok video](https://www.tiktok.com/@elfensky/video/7709427620697378070). No moderator approval is recorded. |
 
 The completed image and release work is in [Finish selected images, release, and prepare promotion](t3-thread://v2/f4c33bd2-f973-45a5-884e-44ab0aedef3d/mcp:launch:eae5b6b0cbce70b768e41fa5f560fd2175f4704879b5437c3a3d89009ea3a91d).
 Andrei publishes public posts himself. Every moderator message requires his approval of the exact draft before sending.
 Release evidence belongs with CONT-06 in `.planning/REQUIREMENTS.md`. Posting scope and stop rules remain in `docs/PROMOTION.md`.
 
-**eli14:** The finished album is online. Four noticeboard owners have received permission requests. Their replies determine where Andrei can advertise it.
+**eli14:** The album is finished and stays on the shelf. Nobody adds pages to it any more, and it carries no advertising.
 
 ## Milestones
 
-- 🚧 **v1.0 Launch-week site** - Phases 1-8 (in progress; GTA 6 launches 2026-11-19)
+- ✅ **v1.0 Launch-week site** - Phases 1-8 (closed 2026-11-29)
 
 ## Phases
 
@@ -45,7 +45,7 @@ Phases 2 to 5 overlap in time. They are groups of one build, not a strict sequen
 - [x] **Phase 3: Launch site (site v1)** - Card pages, countdown, deploy pipelines and page views (completed 2026-11-14)
 - [x] **Phase 4: Timeline (site v2)** - The centred line timeline as the only view (completed 2026-11-15)
 - [x] **Phase 5: Ads and measurement (site v3)** - AdSense Auto ads, Web Vitals and the HTML cache header (completed 2026-11-15)
-- [ ] **Phase 6: Launch-week promotion** - Launch-week site changes, the posting schedule and the result read (in progress)
+- [x] **Phase 6: Launch-week promotion** - Launch-week site changes, the posting schedule and the result read (closed 2026-11-29)
 - [x] **Phase 7: Candidate review** - A local swipe page that sorts candidates into launch and drop (completed 2026-11-16)
 - [x] **Phase 8: Protected deployments** - Dedicated deployment branches and enforced source-branch checks (complete, 2026-11-16)
 
@@ -130,12 +130,10 @@ Andrei confirmed AdSense remains in review. Approval and dashboard settings rema
   4. The card `gta5-farewell-drive` is live on 2026-11-18.
   5. On 2026-11-22 Andrei reads Umami referrers per channel, and the AdSense approval state is written down (approved, pending or refused). Phase 6 can close with ADS-03 still open: Google's approval is external.
 **Plans**: TBD
-**Status**: In progress since 2026-11-15. Production serves the share assets and post-launch code, verified 2026-11-16.
-The HTML cache is active. Two production requests returned `cf-cache-status: HIT`.
-The reviewed selection is verified on staging and production. The first X post is verified.
-Four moderator requests were sent without prior draft approval. Moderator permission remains unconfirmed. The scheduled reply check is disabled.
-Andrei owns public publication, subject to the channel limits and stop rules. Promotion remains open.
-The dated card release, launch-day check, and result reading remain pending.
+**Status**: Closed on 2026-11-29. Criteria 1 and 2 are met: the HTML cache rule is active, and production shows the share
+button and the post-launch line. Criterion 3: one X post and one TikTok video are published, and no moderator approval is
+recorded. Criterion 4: `gta5-farewell-drive` went live with the final update on 2026-11-29, not on 2026-11-18.
+Criterion 5: no referrer read is on record, and AdSense refused the site on 2026-11-29.
 
 ### Phase 7: Candidate review
 **Goal**: Andrei sorts the finds in `research/candidates.json` into launch and drop by swipe or key, and the site follows.
@@ -183,8 +181,7 @@ Keeping these records separate lets checks protect source changes while automati
 ## Progress
 
 **Execution Order:**
-Phases 1 to 5, 7, and 8 are complete. The reviewed selection is verified on staging and production.
-Promotion drafts are prepared. Andrei publishes manually. The assistant must obtain approval before sending any moderator message.
+All phases are complete or closed. The project closed on 2026-11-29.
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
@@ -193,6 +190,6 @@ Promotion drafts are prepared. Andrei publishes manually. The assistant must obt
 | 3. Launch site (site v1) | backdated | Complete | 2026-11-14 |
 | 4. Timeline (site v2) | backdated | Complete | 2026-11-15 |
 | 5. Ads and measurement (site v3) | backdated | Complete | 2026-11-15 |
-| 6. Launch-week promotion | 0/TBD | In progress | - |
+| 6. Launch-week promotion | 0/TBD | Closed | 2026-11-29 |
 | 7. Candidate review | 1/1 | Complete | 2026-11-16 |
 | 8. Protected deployments | 1/1 | Complete | 2026-11-16 |

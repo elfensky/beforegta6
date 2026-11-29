@@ -2,6 +2,8 @@
 
 A personal meme site, "We got ___ before GTA 6": a timeline of cards on one centred line, newest first at `/` and oldest first at `/oldest/`. Andrei works on it. It deploys to the Pi swarm (staging) and the Hetzner swarm (production).
 
+**Closed on 2026-11-29** (Andrei): AdSense dropped, final update shipped. The site stays online as a finished archive, and the idea continues in Pastspan. The repository is archived after the final release.
+
 Shared standards: the developer handbook, `~/vault/knowledge/developer/developer.md` (layout 1.1.0).
 This file holds only what is true of this repo. A personal project (Andrei, 2026-11-13: made for the meme; AdSense dropped on 2026-11-29): commits as `andrei@lav.ren`, `gh` user `elfensky`
 (identity per project: `~/vault/meta/registry.md`).
