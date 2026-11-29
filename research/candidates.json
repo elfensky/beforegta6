@@ -1137,7 +1137,7 @@
     },
     {
       "id": "durian-condom",
-      "status": "hold",
+      "status": "launch",
       "tags": [
         "internet"
       ],
@@ -1153,9 +1153,10 @@
       "source_platform": "reddit",
       "source_engagement": "370 upvotes",
       "image_url": "https://i.redd.it/naxjag39x3qf1.jpeg",
-      "image_note": "product packaging photo (not inspected); check AdSense fit",
+      "image_note": "Product photo from the r/Bolehland post; inspected 2026-11-29, crude but not explicit, no Rockstar art",
       "nsfw": true,
-      "rank_score": 8
+      "rank_score": 8,
+      "image_alt": "A shop shelf with a gold box of Care \"Musang King\" dotted condoms with durian fragrance"
     },
     {
       "id": "gta5-235-million",
@@ -2745,7 +2746,7 @@
     },
     {
       "id": "gta5-farewell-drive",
-      "status": "hold",
+      "status": "launch",
       "tags": [
         "gta"
       ],
@@ -2760,10 +2761,13 @@
       "source_url": "https://www.reddit.com/r/GTA/comments/1xt175m/",
       "source_platform": "reddit",
       "source_engagement": "18,600 upvotes",
-      "image_url": "https://i.redd.it/6rys0tsi6v0i1.jpeg",
-      "image_note": "event flyer for the farewell cruise",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Dusk_skyline_view_of_Los_Angeles%2C_California%2C_looking_west_over_the_Interstate_10_%28Santa_Monica%29_freeway_toward_the_setting_sun_LCCN2013631259.tif/lossy-page1-1280px-Dusk_skyline_view_of_Los_Angeles%2C_California%2C_looking_west_over_the_Interstate_10_%28Santa_Monica%29_freeway_toward_the_setting_sun_LCCN2013631259.tif.jpg",
+      "image_note": "Replaced 2026-11-29: the X screenshot showed GTA 5 gameplay and the in-game map (Rockstar material). Carol M. Highsmith photo, Wikimedia Commons, public domain; no Rockstar art",
       "nsfw": false,
-      "rank_score": 5
+      "rank_score": 5,
+      "image_page": "https://commons.wikimedia.org/wiki/File:Dusk_skyline_view_of_Los_Angeles,_California,_looking_west_over_the_Interstate_10_(Santa_Monica)_freeway_toward_the_setting_sun_LCCN2013631259.tif",
+      "image_license": "Public domain (Carol M. Highsmith, Library of Congress)",
+      "image_alt": "Los Angeles at dusk, with the light trails of the Santa Monica Freeway running toward the sunset"
     },
     {
       "id": "gta5-pc",
@@ -3040,7 +3044,7 @@
     },
     {
       "id": "sex-2",
-      "status": "hold",
+      "status": "launch",
       "tags": [
         "internet"
       ],
@@ -3056,9 +3060,10 @@
       "source_platform": "reddit",
       "source_engagement": "3,661 upvotes",
       "image_url": "https://i.redd.it/m5emjcjeelge1.png",
-      "image_note": "meme image (not inspected); title alone may limit ads",
+      "image_note": "The meme image from the r/BatmanArkham post; inspected 2026-11-29, no Rockstar art",
       "nsfw": false,
-      "rank_score": 4
+      "rank_score": 4,
+      "image_alt": "A fake breaking-news frame of a young man in safety goggles, captioned \"Sex CEO announces a trailer\" and \"We are cooking up a Sex 2 trailer right now!\""
     },
     {
       "id": "jason-irl",
