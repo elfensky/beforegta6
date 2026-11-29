@@ -15,6 +15,15 @@ Generated from `research/candidates.json` by `npm run cards`. Edit the JSON, not
 - `gamestop-short-squeeze`: council round 1 (Mistral Large 4, GLM 5.3) promoted it from the archive.
 - Since 2026-11-15 the site shows Andrei's picks. The highlight rule above is the research bar, not the site rule.
 
+## Pass 4 (2026-11-29)
+
+- Scope: post-launch GTA 6 events, 18-29 November 2026 (18 November is included where the launch had started in New Zealand time, as the live Comcast card does). Skipped everything already in research/candidates.json (candidates and excluded).
+- Searched: first Platinum and 100% completions, speedruns, streaming records, sales and player counts, PSN and Xbox outages, brands, sports teams, police, politicians, celebrities, clergy, Easter eggs and glitches, the meme's inversion (GTA 7, Half-Life 3, The Winds of Winter), Take-Two, the Rockstar union vote. Sources: web search, Kotaku's launch live blog (main lead source), PlayStation Blog, Push Square, Pure Xbox, Insider Gaming, Wccftech, GamesRadar, VGC, IBTimes UK, TechRepublic, Dexerto, TheGamer, PSNProfiles.
+- Ranked best first: meme fit and absurdity, then reach, then source strength. Status is 'drop' for every record; the owner picks.
+- verified=true means the fact_url page was read on 29 November 2026 and states the fact. gta6-first-platinum is verified=false: its only source is an unofficial tracker, and the outlets conflict.
+- Images: Wikimedia Commons only; licence and author come from the Commons API extmetadata. No image was downloaded or inspected visually.
+- No source_engagement figure is given: X, Reddit and Facebook posts could not be read.
+
 ## Counts
 
 | Tag | Launch | Hold | Drop | Total |
@@ -27,9 +36,9 @@ Generated from `research/candidates.json` by `npm run cards`. Edit the JSON, not
 | Sport | 8 | 0 | 19 | 27 |
 | Culture | 11 | 0 | 20 | 31 |
 | Gaming | 8 | 0 | 8 | 16 |
-| GTA | 22 | 0 | 3 | 25 |
+| GTA | 22 | 0 | 16 | 38 |
 | Creators | 2 | 0 | 1 | 3 |
-| Total | 218 | 0 | 178 | 396 |
+| Total | 218 | 0 | 191 | 409 |
 
 ## Politics (72)
 
@@ -439,7 +448,7 @@ Generated from `research/candidates.json` by `npm run cards`. Edit the JSON, not
 | `gta6-in-fortnite` | We got GTA 6 in Fortnite before GTA 6 | 2024-12-08 | gaming, gta |  | 1 | 1 | drop | [x](<https://x.com/HYPEX/status/1865809592447291523>) | – |
 | `nintendo-alarm-clock` | We got the Nintendo alarm clock before GTA 6 | 2024-10-09 | gaming |  | 1 | 1 | drop | [reddit](<https://www.reddit.com/r/gaming/comments/1fzty9o/>) | [fact](<https://en.wikipedia.org/wiki/Nintendo_Sound_Clock:_Alarmo>) |
 
-## GTA (25)
+## GTA (38)
 
 | Id | Title | Date | Tags | World event | Impact | Meme | Status | Post | Fact |
 |---|---|---|---|---|---|---|---|---|---|
@@ -465,6 +474,19 @@ Generated from `research/candidates.json` by `npm run cards`. Edit the JSON, not
 | `gta5-ps4-xbox-one` | GTA V comes out on PS4 and Xbox One | 2014-11-18 | gta |  | 6 | 1 | launch | [other](<https://en.wikipedia.org/wiki/Grand_Theft_Auto_V>) | [fact](<https://en.wikipedia.org/wiki/Grand_Theft_Auto_V>) |
 | `gta5-billion-in-3-days` | GTA V makes $1 billion in three days | 2013-09-20 | gta, world-event | yes | 7 | 1 | launch | [other](<https://en.wikipedia.org/wiki/Grand_Theft_Auto_V>) | [fact](<https://en.wikipedia.org/wiki/Grand_Theft_Auto_V>) |
 | `gta5-ps3-x360` | GTA V comes out on PS3 and Xbox 360 | 2013-09-17 | gta, world-event | yes | 8 | 1 | launch | [reddit](<https://www.reddit.com/r/antimeme/comments/1jv21bd/>) | [fact](<https://en.wikipedia.org/wiki/Grand_Theft_Auto_V>) |
+| `gta6-first-xbox-100-percent` | A player finishes 100% of GTA 6 on Xbox in nine days | 2026-11-28 | gta, gaming |  | 2 | 3 | drop | [other](<https://insider-gaming.com/gta-6-mythic-achievement-unlocked/>) | [fact](<https://insider-gaming.com/gta-6-mythic-achievement-unlocked/>) |
+| `gta6-first-platinum` | The first GTA 6 Platinum trophy arrives six days after launch | 2026-11-25 | gta, gaming |  | 2 | 3 | drop | [other](<https://www.thegamer.com/gta-6-first-person-platinum-trophy/>) | [fact](<https://psnprofiles.com/trophy/43531-grand-theft-auto-vi/1-vice-got-a-price>) |
+| `gta6-vice-city-riddle` | A YouTuber follows power lines for three days to solve a GTA 6 riddle | 2026-11-23 | gta, creators, gaming |  | 1 | 3 | drop | [other](<https://www.videogameschronicle.com/news/one-of-gta-6s-most-elaborate-easter-eggs-has-been-solved/>) | [fact](<https://www.videogameschronicle.com/news/one-of-gta-6s-most-elaborate-easter-eggs-has-been-solved/>) |
+| `gta6-biggest-playstation-launch` | GTA 6 becomes the biggest launch in PlayStation history | 2026-11-22 | gta, gaming, economy |  | 7 | 1 | drop | [other](<https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/>) | [fact](<https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/>) |
+| `jason-snake-husbandry` | A herpetologist reviews Jason's snake tank | 2026-11-20 | gta, science, internet |  | 1 | 5 | drop | [other](<https://kotaku.com/live-updates-on-gta-6-the-biggest-launch-in-gaming-history-2000758030>) | [fact](<https://kotaku.com/live-updates-on-gta-6-the-biggest-launch-in-gaming-history-2000758030>) |
+| `brycexd-39-hour-run` | A streamer finishes GTA 6 in one 39-hour sitting | 2026-11-20 | gta, creators, gaming |  | 2 | 3 | drop | [other](<https://www.gamesradar.com/games/grand-theft-auto/the-first-gta-6-speedrun-is-less-than-40-hours-with-no-breaks-from-a-streamer-who-stayed-up-for-50-plus-hours/>) | [fact](<https://www.gamesradar.com/games/grand-theft-auto/the-first-gta-6-speedrun-is-less-than-40-hours-with-no-breaks-from-a-streamer-who-stayed-up-for-50-plus-hours/>) |
+| `zelnick-gta7-watch` | Take-Two's CEO gets a GTA 7 question on GTA 6's launch day | 2026-11-19 | gta, gaming |  | 2 | 5 | drop | [x](<https://x.com/tbpn/status/2123528091163394236>) | [fact](<https://www.pushsquare.com/news/2026/11/i-mean-guys-really-gta-7-questions-batted-aside-by-take-two-boss>) |
+| `gta6-new-zealand-trick` | 2.1 million gamers 'move' to New Zealand to play GTA 6 early | 2026-11-19 | gta, gaming, internet |  | 4 | 5 | drop | [other](<https://www.purexbox.com/news/2026/11/report-xboxs-new-zealand-trick-has-been-used-by-crazy-numbers-of-people-this-week>) | [fact](<https://kotaku.com/live-updates-on-gta-6-the-biggest-launch-in-gaming-history-2000758030>) |
+| `cnn-gta6-pac-man` | CNN explains GTA 6 as 'the most intense version of Pac-Man' | 2026-11-19 | gta, culture |  | 1 | 5 | drop | [other](<https://kotaku.com/cnn-calls-gta-6-the-most-intense-version-of-pac-man-2000758598>) | [fact](<https://kotaku.com/cnn-calls-gta-6-the-most-intense-version-of-pac-man-2000758598>) |
+| `gta6-streaming-record` | GTA 6 becomes the most-watched game launch in streaming history | 2026-11-18 | gta, creators, internet |  | 5 | 2 | drop | [other](<https://insider-gaming.com/gta-6-streaming-launch-record/>) | [fact](<https://insider-gaming.com/gta-6-streaming-launch-record/>) |
+| `grand-faith-auto` | We got Grand Faith Auto before GTA 6 | 2026-11-18 | gta, culture, internet |  | 1 | 5 | drop | [other](<https://www.dexerto.com/gta/free-christian-gta-6-parody-game-released-where-the-devil-hunts-you-instead-of-cops-3429453/>) | [fact](<https://www.dexerto.com/gta/free-christian-gta-6-parody-game-released-where-the-devil-hunts-you-instead-of-cops-3429453/>) |
+| `gta6-easter-egg-egg` | GTA 6 players find an Easter egg that is an actual egg | 2026-11-18 | gta, gaming, internet |  | 1 | 4 | drop | [other](<https://www.ibtimes.co.uk/gta-6-player-discovers-literal-easter-egg-leonida-1833342>) | [fact](<https://www.ibtimes.co.uk/gta-6-player-discovers-literal-easter-egg-leonida-1833342>) |
+| `psn-down-gta6-launch` | PlayStation Network goes down twice around GTA 6's launch | 2026-11-18 | gta, tech, internet |  | 3 | 2 | drop | [other](<https://www.thedailybeast.com/gamers-revolt-as-playstation-outage-hits-hours-before-gta-6-release>) | [fact](<https://www.techrepublic.com/article/news-psn-back-online-gta-6-outages/>) |
 | `gta6-before-milk` | We got GTA 6 before milk expiring | 2026-11-02 | gta |  | 1 | 6 | drop | [reddit](<https://www.reddit.com/r/GTA6/comments/1xlvtoc/>) | – |
 | `jason-irl` | We got Jason in real life before GTA 6 | 2025-05-16 | gta, internet |  | – | – | drop | [reddit](<https://www.reddit.com/r/GTA/comments/1ko1efg/>) | – |
 | `gta-7-before-gta-6` | We got GTA 7 before GTA 6 | 2023-11-08 | gta |  | 1 | 8 | drop | [x](<https://x.com/OvOBrezzzy/status/1722322332646010944>) | – |
