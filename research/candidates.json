@@ -12206,7 +12206,7 @@
     },
     {
       "id": "nauru-to-naoero",
-      "status": "drop",
+      "status": "launch",
       "tags": [
         "politics"
       ],
@@ -12230,8 +12230,8 @@
       "impact_score": 2,
       "meme_score": 1,
       "review_decision": {
-        "choice": "no",
-        "decided_at": "2026-11-17T13:11:17.397Z"
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:18:14.904Z"
       }
     },
     {
@@ -12259,7 +12259,11 @@
       "meme_score": 2,
       "image_page": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_at_the_Platinum_Jubilee_-_Platinum_Pageant.jpg",
       "image_license": "CC BY 2.0 (Number 10)",
-      "image_alt": "Queen Elizabeth II in green at Buckingham Palace during the Platinum Pageant, June 2022"
+      "image_alt": "Queen Elizabeth II in green at Buckingham Palace during the Platinum Pageant, June 2022",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:18:18.155Z"
+      }
     },
     {
       "id": "nvidia-ceo-probe",
@@ -12287,7 +12291,11 @@
       "source_note": "Latest primary evidence checked 2026-11-17: Nvidia's CEO-transition announcement (archive 6955) and original board statement (archive 6956). Covers the confirmed resignation, not unproven personal or espionage allegations.",
       "image_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
       "image_license": "CC BY-SA 4.0 (Anderseidesvik)",
-      "image_alt": "Jensen Huang in glasses and a black leather jacket at a Stanford fireside chat in April 2026"
+      "image_alt": "Jensen Huang in glasses and a black leather jacket at a Stanford fireside chat in April 2026",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:18:19.418Z"
+      }
     },
     {
       "id": "tesla-cybercab",
@@ -12295,7 +12303,7 @@
       "tags": [
         "tech"
       ],
-      "title": "We got a Tesla designed with no steering wheel before GTA 6",
+      "title": "We got the Cybercab release before GTA 6",
       "blurb": "Tesla unveiled the Cybercab, a robotaxi designed without a steering wheel or pedals, on 10 October 2024. Tesla said production began at Giga Texas on 22 April 2026.",
       "kind": "real-event",
       "event_date": "2026-04-22",
@@ -12313,7 +12321,12 @@
       "meme_score": 2,
       "image_page": "https://commons.wikimedia.org/wiki/File:Front_of_the_Tesla_Cybercab.jpg",
       "image_license": "CC BY 2.0 (Steve Jurvetson)",
-      "image_alt": "Front of a gold Tesla Cybercab with both butterfly doors open, at its unveiling night in October 2024"
+      "image_alt": "Front of a gold Tesla Cybercab with both butterfly doors open, at its unveiling night in October 2024",
+      "review_notes": "Cyberback release before gta6",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:18:53.200Z"
+      }
     },
     {
       "id": "covid-pandemic",
@@ -12343,7 +12356,11 @@
       "impact": "The whole world: lockdowns, closed schools and workplaces, and a chip shortage that hit cars, consoles and graphics cards.",
       "impact_score": 10,
       "meme_score": 1,
-      "source_note": "WHO, 11 March 2020: 'We have therefore made the assessment that COVID-19 can be characterized as a pandemic.' WHO, 5 May 2023: COVID-19 'no longer constitutes a public health emergency of international concern (PHEIC)'. Chip-shortage link from the merged chip-shortage record (Wikipedia, secondary)."
+      "source_note": "WHO, 11 March 2020: 'We have therefore made the assessment that COVID-19 can be characterized as a pandemic.' WHO, 5 May 2023: COVID-19 'no longer constitutes a public health emergency of international concern (PHEIC)'. Chip-shortage link from the merged chip-shortage record (Wikipedia, secondary).",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:18:56.464Z"
+      }
     },
     {
       "id": "gta6-pc-before-gta6-pc",
@@ -12371,7 +12388,11 @@
       "nsfw": false,
       "impact_score": 3,
       "meme_score": 4,
-      "source_note": "Source is Kotaku, not the Reddit post (Andrei, 2026-11-20): the post announces a pirated torrent and a meme coin, and AdSense review is open. Post: https://www.reddit.com/r/GTA6unmoderated/comments/1y0io5k/ by u/zech_meme, 19 November 2026 19:39 UTC, \"Cyberleek dropped the Xbox GTA6 build\" (5,073 upvotes, 1,396 comments on 2026-11-20). Top comment by u/marianek_ (963 points): \"Well that's the final meme stage, ‘we got gta 6 on PC before gta 6 on pc’\". Kotaku, 19 November 2026: Cyberleek holds back the executable until its meme coin reaches a $15 million market cap; Kotaku could not verify the files."
+      "source_note": "Source is Kotaku, not the Reddit post (Andrei, 2026-11-20): the post announces a pirated torrent and a meme coin, and AdSense review is open. Post: https://www.reddit.com/r/GTA6unmoderated/comments/1y0io5k/ by u/zech_meme, 19 November 2026 19:39 UTC, \"Cyberleek dropped the Xbox GTA6 build\" (5,073 upvotes, 1,396 comments on 2026-11-20). Top comment by u/marianek_ (963 points): \"Well that's the final meme stage, ‘we got gta 6 on PC before gta 6 on pc’\". Kotaku, 19 November 2026: Cyberleek holds back the executable until its meme coin reaches a $15 million market cap; Kotaku could not verify the files.",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:18:58.863Z"
+      }
     },
     {
       "id": "gta6-day-one-sales",
@@ -12401,7 +12422,11 @@
       "impact_score": 9,
       "meme_score": 1,
       "source_note": "Take-Two press release, 20 November 2026: 'Grand Theft Auto VI day one retail sales* reached $3.79 billion, setting a new record for entertainment across any medium' (*'based on company estimates through end of day November 19th worldwide'), and 'sold 32.5 million units pre-release, a new record across all platforms'. The figure is retail sales, not Take-Two revenue. The circulating '$3.5 billion on day one' is the top of Take-Two's guidance for the whole quarter ($3.35-3.5 billion net bookings, Q2 FY2027 release, 9 November 2026, https://www.sec.gov/Archives/edgar/data/946581/000162828026072175/ttwo2q27earningsrelease.htm). GTA V, 2013: 'first day sell-through of more than $800 million worldwide' (Take-Two). PlayStation Store and Microsoft Store each called it their most pre-ordered game (10 November 2026).",
-      "presentation": "milestone"
+      "presentation": "milestone",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:19:01.258Z"
+      }
     },
     {
       "id": "gta6-perfect-reviews",
@@ -12430,7 +12455,11 @@
       "impact_score": 6,
       "meme_score": 2,
       "source_note": "Dexerto, 18 November 2026: Metacritic 99 from 109 reviews after the embargo, tied with The Legend of Zelda: Ocarina of Time for the highest Metascore ever. OpenCritic, read 2026-11-22: Top Critic Average 99, 100% Critics Recommend, 94 reviews; its review pages showed 72 numeric scores, 59 of them perfect (10/10, 5/5 or 100/100) from 58 outlets, as BaziCenter reviewed PS5 and Xbox apart. IGN 10/10 (Luke Reilly), GameSpot 10/10 (Tamoor Hussain), Eurogamer 5/5 (Chris Tapsell). Take-Two, 19 November 2026: 'Highest Rated Game of All Time on PlayStation 5 and Xbox Series X|S' (https://ir.take2games.com/node/32696/pdf).",
-      "presentation": "milestone"
+      "presentation": "milestone",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:19:02.548Z"
+      }
     },
     {
       "id": "gta6-comcast-traffic",
@@ -12459,7 +12488,11 @@
       "nsfw": false,
       "impact_score": 6,
       "meme_score": 3,
-      "source_note": "Comcast, 20 November 2026: 'At peak periods during the GTAVI launch, the game accounted for as much as 24 percent of all traffic across Comcast's network'; the launch gave 'the two biggest Internet traffic days in Comcast network history'. It is Comcast's network only: the viral 'a quarter of all US internet traffic' drops that limit. DE-CIX press release, 19 November 2026 (https://www.de-cix.net/en/about-de-cix/media/press-releases/gta-vi-global-data-traffic-hits-record-breaking-high): 'an all-time high of 33.03 terabits per second at DE-CIX Internet Exchanges worldwide', which 'coincided with' the launch; 20:20 CET on 18 November. Also reported: Proximus (Belgium) record peak of 7.04 Tbit/s at about 23:00 on 18 November (Brussels Times, not read)."
+      "source_note": "Comcast, 20 November 2026: 'At peak periods during the GTAVI launch, the game accounted for as much as 24 percent of all traffic across Comcast's network'; the launch gave 'the two biggest Internet traffic days in Comcast network history'. It is Comcast's network only: the viral 'a quarter of all US internet traffic' drops that limit. DE-CIX press release, 19 November 2026 (https://www.de-cix.net/en/about-de-cix/media/press-releases/gta-vi-global-data-traffic-hits-record-breaking-high): 'an all-time high of 33.03 terabits per second at DE-CIX Internet Exchanges worldwide', which 'coincided with' the launch; 20:20 CET on 18 November. Also reported: Proximus (Belgium) record peak of 7.04 Tbit/s at about 23:00 on 18 November (Brussels Times, not read).",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:19:05.240Z"
+      }
     },
     {
       "id": "barnyard-blue-before-rac7",
@@ -12487,11 +12520,15 @@
       "nsfw": false,
       "impact_score": 2,
       "meme_score": 5,
-      "source_note": "Kotaku, 18 November 2026: 'the post on Snapmatic joking about getting a Barnyard Blue video game before Race and Chase 7 seems to be Rockstar acknowledging the years of people posting comments online like “I can’t believe we got [insert game] before GTA 6”'. In-game text, as quoted by FandomWire (https://fandomwire.com/gta-6-joke-aimed-at-impatient-fans/): 'we really got barnyard blue games before RAC7'. Found by @SoggyNeko on X (https://x.com/SoggyNeko/status/2123029791784009851, engagement not read)."
+      "source_note": "Kotaku, 18 November 2026: 'the post on Snapmatic joking about getting a Barnyard Blue video game before Race and Chase 7 seems to be Rockstar acknowledging the years of people posting comments online like “I can’t believe we got [insert game] before GTA 6”'. In-game text, as quoted by FandomWire (https://fandomwire.com/gta-6-joke-aimed-at-impatient-fans/): 'we really got barnyard blue games before RAC7'. Found by @SoggyNeko on X (https://x.com/SoggyNeko/status/2123029791784009851, engagement not read).",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:19:07.132Z"
+      }
     },
     {
       "id": "benny-the-bull-gta6",
-      "status": "launch",
+      "status": "drop",
       "tags": [
         "gta",
         "sport"
@@ -12515,7 +12552,11 @@
       "nsfw": false,
       "impact_score": 1,
       "meme_score": 4,
-      "source_note": "Bleacher Report, 21 November 2026: 'Benny The Bull was busy playing the new game in the franchise during pregame intros' on Friday night; 'the Bulls weren't providing much entertainment in a 98-94 loss to the Wizards, who snapped their eight-game losing streak.' The Chicago Bulls posted the video. Also ClutchPoints, 20 November 2026: https://clutchpoints.com/nba/chicago-bulls/bulls-news-benny-the-bull-gta-6-player-introductions"
+      "source_note": "Bleacher Report, 21 November 2026: 'Benny The Bull was busy playing the new game in the franchise during pregame intros' on Friday night; 'the Bulls weren't providing much entertainment in a 98-94 loss to the Wizards, who snapped their eight-game losing streak.' The Chicago Bulls posted the video. Also ClutchPoints, 20 November 2026: https://clutchpoints.com/nba/chicago-bulls/bulls-news-benny-the-bull-gta-6-player-introductions",
+      "review_decision": {
+        "choice": "no",
+        "decided_at": "2026-11-29T19:19:09.742Z"
+      }
     },
     {
       "id": "aurora-police-six-stars",
@@ -12543,7 +12584,11 @@
       "nsfw": false,
       "impact_score": 1,
       "meme_score": 4,
-      "source_note": "WKRC (Sinclair), 19 November 2026, 05:53 EST: 'Authorities issued a statement addressing “Vice City transplants” on the release night'; 'Stealing a car can still be a felony'; 'And unfortunately, we do not have a six-star system ... One star is plenty and will lead to you in handcuffs.' The department's own social post was not read."
+      "source_note": "WKRC (Sinclair), 19 November 2026, 05:53 EST: 'Authorities issued a statement addressing “Vice City transplants” on the release night'; 'Stealing a car can still be a felony'; 'And unfortunately, we do not have a six-star system ... One star is plenty and will lead to you in handcuffs.' The department's own social post was not read.",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:19:11.166Z"
+      }
     },
     {
       "id": "pocketpair-vice-city-trip",
@@ -12571,7 +12616,11 @@
       "nsfw": false,
       "impact_score": 1,
       "meme_score": 4,
-      "source_note": "Palworld on X, 12 November 2026: 'All Pocketpair employees have been granted special leave to attend to an urgent five-day business trip in Vice City when GTA6 launches.' (engagement not read; X refused the fetch). Shacknews, 12 November 2026: employees 'will be excused from their regular duties between November 19 and November 23'."
+      "source_note": "Palworld on X, 12 November 2026: 'All Pocketpair employees have been granted special leave to attend to an urgent five-day business trip in Vice City when GTA6 launches.' (engagement not read; X refused the fetch). Shacknews, 12 November 2026: employees 'will be excused from their regular duties between November 19 and November 23'.",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:19:13.175Z"
+      }
     },
     {
       "id": "dr-xbox-doctors-notes",
@@ -12599,7 +12648,11 @@
       "nsfw": false,
       "impact_score": 1,
       "meme_score": 4,
-      "source_note": "Kotaku, 17 November 2026: 'Microsoft paid DJ Khaled to go by Dr. Xbox this week and give fans personalized “doctor’s notes” providing excuses for them to take November 19 off.' 6abc/ABC30, 18 November 2026: the site says 'Doctor's note is not real. XBOX is not responsible if your employer doesn't have a sense of humor'. A research pass gave 16 November as the post date; not confirmed, so the timeline uses the Kotaku date."
+      "source_note": "Kotaku, 17 November 2026: 'Microsoft paid DJ Khaled to go by Dr. Xbox this week and give fans personalized “doctor’s notes” providing excuses for them to take November 19 off.' 6abc/ABC30, 18 November 2026: the site says 'Doctor's note is not real. XBOX is not responsible if your employer doesn't have a sense of humor'. A research pass gave 16 November as the post date; not confirmed, so the timeline uses the Kotaku date.",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:19:20.111Z"
+      }
     },
     {
       "id": "zelnick-gta7-watch",
@@ -12627,11 +12680,15 @@
       "nsfw": false,
       "impact_score": 2,
       "meme_score": 5,
-      "source_note": "Push Square (Sammy Barker), 23 November 2026: Zelnick on TBPN, asked by host Jordi how big the GTA 7 map could be: 'Let me check my watch. Oh, it's still November 19th. And you're asking a question about GTA 7. I mean, guys, really?' Kotaku launch live blog, 19 November 2026 (https://kotaku.com/live-updates-on-gta-6-the-biggest-launch-in-gaming-history-2000758030), embeds the TBPN post of 19 November 2026: Jordi: 'Theoretically, GTA 7 could just be a live version of the entire world, right?' Zelnick: 'We went live with GTA 6 on November 19. Let me check my watch. Oh, it's still November 19. And you're asking a question about GTA 7.' The two transcripts differ by one word ('19th'). The X post itself was not read (x.com returns HTTP 402 without a login), so its engagement is unknown. This is the meme's inversion: GTA 7 questions before GTA 6 is a day old."
+      "source_note": "Push Square (Sammy Barker), 23 November 2026: Zelnick on TBPN, asked by host Jordi how big the GTA 7 map could be: 'Let me check my watch. Oh, it's still November 19th. And you're asking a question about GTA 7. I mean, guys, really?' Kotaku launch live blog, 19 November 2026 (https://kotaku.com/live-updates-on-gta-6-the-biggest-launch-in-gaming-history-2000758030), embeds the TBPN post of 19 November 2026: Jordi: 'Theoretically, GTA 7 could just be a live version of the entire world, right?' Zelnick: 'We went live with GTA 6 on November 19. Let me check my watch. Oh, it's still November 19. And you're asking a question about GTA 7.' The two transcripts differ by one word ('19th'). The X post itself was not read (x.com returns HTTP 402 without a login), so its engagement is unknown. This is the meme's inversion: GTA 7 questions before GTA 6 is a day old.",
+      "review_decision": {
+        "choice": "no",
+        "decided_at": "2026-11-29T19:19:22.727Z"
+      }
     },
     {
       "id": "gta6-biggest-playstation-launch",
-      "status": "drop",
+      "status": "launch",
       "tags": [
         "gta",
         "gaming",
@@ -12656,11 +12713,15 @@
       "nsfw": false,
       "impact_score": 7,
       "meme_score": 1,
-      "source_note": "PlayStation Blog (Tim Turi, SIE), 23 November 2026: 'becoming the biggest game launch in PlayStation history, across three decades and five console generations'; 'More than 39 million unique players have experienced Jason and Lucia's story in Grand Theft Auto VI on PlayStation 5'; 'a new record for the highest number of concurrent players for any game on PlayStation'; 'players cumulatively logged an incredible 683 million hours'; 'an average of 17.4 hours'; footnote: 'SIE internal data collected from November 19, 2026, to November 22, 2026'. Also Push Square (Liam Croft), 24 November 2026, which notes the figure is unique players, not copies sold. Not the same fact as the live gta6-day-one-sales card (Take-Two retail sales)."
+      "source_note": "PlayStation Blog (Tim Turi, SIE), 23 November 2026: 'becoming the biggest game launch in PlayStation history, across three decades and five console generations'; 'More than 39 million unique players have experienced Jason and Lucia's story in Grand Theft Auto VI on PlayStation 5'; 'a new record for the highest number of concurrent players for any game on PlayStation'; 'players cumulatively logged an incredible 683 million hours'; 'an average of 17.4 hours'; footnote: 'SIE internal data collected from November 19, 2026, to November 22, 2026'. Also Push Square (Liam Croft), 24 November 2026, which notes the figure is unique players, not copies sold. Not the same fact as the live gta6-day-one-sales card (Take-Two retail sales).",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:19:24.946Z"
+      }
     },
     {
       "id": "gta6-new-zealand-trick",
-      "status": "drop",
+      "status": "launch",
       "tags": [
         "gta",
         "gaming",
@@ -12685,11 +12746,15 @@
       "nsfw": false,
       "impact_score": 4,
       "meme_score": 5,
-      "source_note": "Kotaku launch live blog, entry of 19 November 2026, '2.1 Million People Pretended To Live In New Zealand To Play GTA 6 Early': 'according to new estimates from data firm Ampere Analysis. Roughly 1.5 million Xbox players in the U.S. used the trick to start playing 18 hours early, while roughly 600,000 players in the UK switched their console's region'. Pure Xbox (Fraser Gilbert), 20 November 2026, via The Game Business: 'over 2.1 million people played GTA 6 in the US and the UK before it was officially released', '1.5 million of them ended up using it on Xbox', 'Only around 100,000 people tried the trick on PS5 in the U.S.' The two reports split the 2.1 million differently (Kotaku: all Xbox; Pure Xbox: 1.5 million on Xbox), so the blurb gives only the total. It is an analyst estimate; Rockstar and Microsoft gave no figure. The Game Business post: https://x.com/thegamebusiness/status/2123442660811911590 (not read)."
+      "source_note": "Kotaku launch live blog, entry of 19 November 2026, '2.1 Million People Pretended To Live In New Zealand To Play GTA 6 Early': 'according to new estimates from data firm Ampere Analysis. Roughly 1.5 million Xbox players in the U.S. used the trick to start playing 18 hours early, while roughly 600,000 players in the UK switched their console's region'. Pure Xbox (Fraser Gilbert), 20 November 2026, via The Game Business: 'over 2.1 million people played GTA 6 in the US and the UK before it was officially released', '1.5 million of them ended up using it on Xbox', 'Only around 100,000 people tried the trick on PS5 in the U.S.' The two reports split the 2.1 million differently (Kotaku: all Xbox; Pure Xbox: 1.5 million on Xbox), so the blurb gives only the total. It is an analyst estimate; Rockstar and Microsoft gave no figure. The Game Business post: https://x.com/thegamebusiness/status/2123442660811911590 (not read).",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:19:27.159Z"
+      }
     },
     {
       "id": "gta6-streaming-record",
-      "status": "drop",
+      "status": "launch",
       "tags": [
         "gta",
         "creators",
@@ -12714,7 +12779,11 @@
       "nsfw": false,
       "impact_score": 5,
       "meme_score": 2,
-      "source_note": "Insider Gaming (Robert DeFelice), 18 November 2026, citing Streams Charts: 'all-time peak of 7.6 million viewers' across Twitch, Kick and YouTube 'within minutes of release'; Twitch peak 3.29 million; Kick 1.5 million; previous launch record Valorant at 1.737 million. Wccftech (Alessio Palumbo), 18 November 2026, 1:30 pm EST: '3.3 million live viewers' on Twitch, past League of Legends, which 'peaked at 3.1 million Twitch viewers on November 6, 2022'. The record is for one game category, not all of Twitch. Streams Charts later gave about 7.91 million combined (search result only; streamscharts.com returned HTTP 403). Different from the live gta6-comcast-traffic card (network traffic)."
+      "source_note": "Insider Gaming (Robert DeFelice), 18 November 2026, citing Streams Charts: 'all-time peak of 7.6 million viewers' across Twitch, Kick and YouTube 'within minutes of release'; Twitch peak 3.29 million; Kick 1.5 million; previous launch record Valorant at 1.737 million. Wccftech (Alessio Palumbo), 18 November 2026, 1:30 pm EST: '3.3 million live viewers' on Twitch, past League of Legends, which 'peaked at 3.1 million Twitch viewers on November 6, 2022'. The record is for one game category, not all of Twitch. Streams Charts later gave about 7.91 million combined (search result only; streamscharts.com returned HTTP 403). Different from the live gta6-comcast-traffic card (network traffic).",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:19:29.913Z"
+      }
     },
     {
       "id": "cnn-gta6-pac-man",
@@ -12742,11 +12811,15 @@
       "nsfw": false,
       "impact_score": 1,
       "meme_score": 5,
-      "source_note": "Kotaku (Zack Zwiezen), 19 November 2026, 'CNN Calls GTA 6 The Most Intense Version Of Pac-Man': 'If you're not a gamer, think of it as the most intense version of Pac-Man where you are being chased…'. The article does not name the show or the hosts. A clip was posted on Bluesky by Raj Patel (@rajio.bsky.social): 'Come on, man. This industry made over 200 Billion dollars in revenue last year alone. What are we doing here?' Kotaku's live blog also embeds a Def Noodles X post (https://x.com/defnoodlesreal/status/2123520276747162044) saying CNN hosts were surprised that GTA 6 downloads without a disc (not read; engagement unknown)."
+      "source_note": "Kotaku (Zack Zwiezen), 19 November 2026, 'CNN Calls GTA 6 The Most Intense Version Of Pac-Man': 'If you're not a gamer, think of it as the most intense version of Pac-Man where you are being chased…'. The article does not name the show or the hosts. A clip was posted on Bluesky by Raj Patel (@rajio.bsky.social): 'Come on, man. This industry made over 200 Billion dollars in revenue last year alone. What are we doing here?' Kotaku's live blog also embeds a Def Noodles X post (https://x.com/defnoodlesreal/status/2123520276747162044) saying CNN hosts were surprised that GTA 6 downloads without a disc (not read; engagement unknown).",
+      "review_decision": {
+        "choice": "no",
+        "decided_at": "2026-11-29T19:19:33.958Z"
+      }
     },
     {
       "id": "gta6-first-platinum",
-      "status": "drop",
+      "status": "launch",
       "tags": [
         "gta",
         "gaming"
@@ -12770,11 +12843,15 @@
       "nsfw": false,
       "impact_score": 2,
       "meme_score": 3,
-      "source_note": "verified=false: no official or major-outlet source confirms who was first. PSNProfiles Platinum Club page, read on 29 November 2026 in a browser: 25 achievers (0.02%); first achiever 'p789cs', '25th Nov 2026 8:06:51 PM' (time zone not shown); the trophy text is 'Congratulations! You're a Leonida Legend.'; 25 players are also listed as 100% completed. PSNProfiles is an unofficial tracker ('not affiliated with Sony or PlayStation'). Conflict: TheGamer (Josh Coulson), 23 November 2026, reported PSNProfiles user 'Danpool85' as 'the solitary player to have unlocked the game's Platinum Trophy on PS5', likely with an early review copy; VGTimes, 24 November 2026, dates it 22 November. Danpool85 is not on the list today, so the earlier claim was probably removed. GamingBible, 29 November 2026, says no PlayStation player has the Platinum yet, which the list contradicts. The blurb names no player because the first achiever is a private person."
+      "source_note": "verified=false: no official or major-outlet source confirms who was first. PSNProfiles Platinum Club page, read on 29 November 2026 in a browser: 25 achievers (0.02%); first achiever 'p789cs', '25th Nov 2026 8:06:51 PM' (time zone not shown); the trophy text is 'Congratulations! You're a Leonida Legend.'; 25 players are also listed as 100% completed. PSNProfiles is an unofficial tracker ('not affiliated with Sony or PlayStation'). Conflict: TheGamer (Josh Coulson), 23 November 2026, reported PSNProfiles user 'Danpool85' as 'the solitary player to have unlocked the game's Platinum Trophy on PS5', likely with an early review copy; VGTimes, 24 November 2026, dates it 22 November. Danpool85 is not on the list today, so the earlier claim was probably removed. GamingBible, 29 November 2026, says no PlayStation player has the Platinum yet, which the list contradicts. The blurb names no player because the first achiever is a private person.",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:19:36.143Z"
+      }
     },
     {
       "id": "gta6-first-xbox-100-percent",
-      "status": "drop",
+      "status": "launch",
       "tags": [
         "gta",
         "gaming"
@@ -12798,7 +12875,11 @@
       "nsfw": false,
       "impact_score": 2,
       "meme_score": 3,
-      "source_note": "Insider Gaming (Tom Henderson), 28 November 2026: X user @Mr_Dishyy unlocked the Mythic achievement 'A Long Road' on Xbox nine days after release and posted a short video of the unlock, 'including showing all of his stats'; 'As of now, it appears no one on PlayStation has been able to get the Platinum trophy'. GamingBible (Jack Marsh), 29 November 2026: 'GTA VI has its first reported 100% completion on Xbox'. Tech4Gamers (Sajjad Hussain), 29 November 2026: gamertag 'II Dish II', '151 hours and 58 minutes'. No outlet checked the claim independently. PSNProfiles lists PS5 Platinum holders from 25 November (see gta6-first-platinum), so this is the first reported Xbox 100%, not the first overall. His X post was not read (x.com login wall)."
+      "source_note": "Insider Gaming (Tom Henderson), 28 November 2026: X user @Mr_Dishyy unlocked the Mythic achievement 'A Long Road' on Xbox nine days after release and posted a short video of the unlock, 'including showing all of his stats'; 'As of now, it appears no one on PlayStation has been able to get the Platinum trophy'. GamingBible (Jack Marsh), 29 November 2026: 'GTA VI has its first reported 100% completion on Xbox'. Tech4Gamers (Sajjad Hussain), 29 November 2026: gamertag 'II Dish II', '151 hours and 58 minutes'. No outlet checked the claim independently. PSNProfiles lists PS5 Platinum holders from 25 November (see gta6-first-platinum), so this is the first reported Xbox 100%, not the first overall. His X post was not read (x.com login wall).",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:19:38.694Z"
+      }
     },
     {
       "id": "jason-snake-husbandry",
@@ -12827,11 +12908,15 @@
       "nsfw": false,
       "impact_score": 1,
       "meme_score": 5,
-      "source_note": "Kotaku launch live blog, entry of 20 November 2026, 'Snake Owners Are Lamenting Jason's Terrible Reptile Husbandry': 'Jake Weeks co-runs the Reptile Academy in Dorset, England'; his Facebook post asks '“Has the snake got room to stretch out?”', '“Can it choose between warmer and cooler spots?”', 'Does it have sufficient UV-B?', and notes '“That drop-feeding technique leaves a little to be desired.”' The post 'offers to provide Rockstar with any “in-game reptile husbandry upgrades” they might require'. The same entry cites a Reddit r/mildlyinfuriating post (https://www.reddit.com/r/mildlyinfuriating/comments/1y0v9t6/friend_is_dragging_down_my_enjoyment_of_gta_6/) about a friend's ten-minute rant on the cage: 'They spent 13 years on this thing and did no fucking research.' The Facebook post's date and URL are not given (event_date null); Reddit was not read (login wall)."
+      "source_note": "Kotaku launch live blog, entry of 20 November 2026, 'Snake Owners Are Lamenting Jason's Terrible Reptile Husbandry': 'Jake Weeks co-runs the Reptile Academy in Dorset, England'; his Facebook post asks '“Has the snake got room to stretch out?”', '“Can it choose between warmer and cooler spots?”', 'Does it have sufficient UV-B?', and notes '“That drop-feeding technique leaves a little to be desired.”' The post 'offers to provide Rockstar with any “in-game reptile husbandry upgrades” they might require'. The same entry cites a Reddit r/mildlyinfuriating post (https://www.reddit.com/r/mildlyinfuriating/comments/1y0v9t6/friend_is_dragging_down_my_enjoyment_of_gta_6/) about a friend's ten-minute rant on the cage: 'They spent 13 years on this thing and did no fucking research.' The Facebook post's date and URL are not given (event_date null); Reddit was not read (login wall).",
+      "review_decision": {
+        "choice": "no",
+        "decided_at": "2026-11-29T19:19:40.974Z"
+      }
     },
     {
       "id": "grand-faith-auto",
-      "status": "drop",
+      "status": "launch",
       "tags": [
         "gta",
         "culture",
@@ -12856,11 +12941,15 @@
       "nsfw": false,
       "impact_score": 1,
       "meme_score": 5,
-      "source_note": "Dexerto (Nathan Warby), 18 November 2026: The Babylon Bee's 'Grand Faith Auto', free in the web browser, set in 'New Mercy'; launch trailer post: 'Available November 18!'; good deeds earn 'stars of divine approval. Get all five, and the devil himself comes looking for you instead of the cops.' CEO Seth Dillon does not expect it to rival GTA 6 and calls it a 'Christian alternative' (paraphrase). It came out one day before GTA 6, so it fits the original meme. Religion is allowed under the content rules; the game is not hate content. Only one outlet read."
+      "source_note": "Dexerto (Nathan Warby), 18 November 2026: The Babylon Bee's 'Grand Faith Auto', free in the web browser, set in 'New Mercy'; launch trailer post: 'Available November 18!'; good deeds earn 'stars of divine approval. Get all five, and the devil himself comes looking for you instead of the cops.' CEO Seth Dillon does not expect it to rival GTA 6 and calls it a 'Christian alternative' (paraphrase). It came out one day before GTA 6, so it fits the original meme. Religion is allowed under the content rules; the game is not hate content. Only one outlet read.",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:19:43.313Z"
+      }
     },
     {
       "id": "brycexd-39-hour-run",
-      "status": "drop",
+      "status": "launch",
       "tags": [
         "gta",
         "creators",
@@ -12885,11 +12974,15 @@
       "nsfw": false,
       "impact_score": 2,
       "meme_score": 3,
-      "source_note": "GamesRadar, 20 November 2026 (14:37 UTC): 'Less than two full days into the release of Grand Theft Auto 6, streamer BrycexD managed to hit credits through one continuous play-through, thus getting the inaugural speedrun. His time? 39:38:22.03.' 'Speedrun.com's leaderboards don't open for another 41-and-a-half days'. iXBT.games, 20 November 2026, quotes his post: 'WE DID IT!!! I am the first person in the world to beat the official release version of Grand Theft Auto VI!' and 'I stayed awake for over 50 hours and took no breaks.' The exact finish date is not given (event_date null). His social post was not read."
+      "source_note": "GamesRadar, 20 November 2026 (14:37 UTC): 'Less than two full days into the release of Grand Theft Auto 6, streamer BrycexD managed to hit credits through one continuous play-through, thus getting the inaugural speedrun. His time? 39:38:22.03.' 'Speedrun.com's leaderboards don't open for another 41-and-a-half days'. iXBT.games, 20 November 2026, quotes his post: 'WE DID IT!!! I am the first person in the world to beat the official release version of Grand Theft Auto VI!' and 'I stayed awake for over 50 hours and took no breaks.' The exact finish date is not given (event_date null). His social post was not read.",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:19:45.026Z"
+      }
     },
     {
       "id": "gta6-easter-egg-egg",
-      "status": "drop",
+      "status": "launch",
       "tags": [
         "gta",
         "gaming",
@@ -12914,11 +13007,15 @@
       "nsfw": false,
       "impact_score": 1,
       "meme_score": 4,
-      "source_note": "IBTimes UK (Clark Garret Alvarez), 19 November 2026, 09:51 GMT: a 'bird's nest filled with brightly coloured eggs' on a tower in Leonida; throwing one toward the ground triggers a short cutscene in which it hits a vehicle's windscreen below; footage shared by X user xGarbett on 18 November 2026; the egg sequence 'remains a player-reported discovery rather than an officially documented feature'. Kotaku launch live blog, 18 November 2026: a player found an Easter egg in a nest atop the tallest radio tower and threw it off, triggering a short cutscene. The X post and its engagement were not read."
+      "source_note": "IBTimes UK (Clark Garret Alvarez), 19 November 2026, 09:51 GMT: a 'bird's nest filled with brightly coloured eggs' on a tower in Leonida; throwing one toward the ground triggers a short cutscene in which it hits a vehicle's windscreen below; footage shared by X user xGarbett on 18 November 2026; the egg sequence 'remains a player-reported discovery rather than an officially documented feature'. Kotaku launch live blog, 18 November 2026: a player found an Easter egg in a nest atop the tallest radio tower and threw it off, triggering a short cutscene. The X post and its engagement were not read.",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:19:46.631Z"
+      }
     },
     {
       "id": "gta6-vice-city-riddle",
-      "status": "drop",
+      "status": "launch",
       "tags": [
         "gta",
         "creators",
@@ -12943,11 +13040,15 @@
       "nsfw": false,
       "impact_score": 1,
       "meme_score": 3,
-      "source_note": "VGC (Jordan Middler), 23 November 2026, 'One of GTA 6's most elaborate Easter eggs has been solved': a riddle with a GTA: Vice City chime; players flip switches at substations across Leonida and need Vice City's cheat codes; it opens a portal to a PS2-style 1980s game with a Danny Dyer cameo as Kent Paul; the reward is Tommy Vercetti's shirt and motorbike. Memeio: he 'spent three days following powerlines in game to find the substations'. Kotaku's 'coolest details' list also mentions it (not read)."
+      "source_note": "VGC (Jordan Middler), 23 November 2026, 'One of GTA 6's most elaborate Easter eggs has been solved': a riddle with a GTA: Vice City chime; players flip switches at substations across Leonida and need Vice City's cheat codes; it opens a portal to a PS2-style 1980s game with a Danny Dyer cameo as Kent Paul; the reward is Tommy Vercetti's shirt and motorbike. Memeio: he 'spent three days following powerlines in game to find the substations'. Kotaku's 'coolest details' list also mentions it (not read).",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:19:49.080Z"
+      }
     },
     {
       "id": "psn-down-gta6-launch",
-      "status": "drop",
+      "status": "launch",
       "tags": [
         "gta",
         "tech",
@@ -12972,7 +13073,11 @@
       "nsfw": false,
       "impact_score": 3,
       "meme_score": 2,
-      "source_note": "TechRepublic (staff), 19 November 2026: on 18 November 'Users reported failed sign-ins and connection problems' (IsDown logged a 32-minute disruption); on 19 November IsDown recorded about 24 minutes of degraded Gaming and Social services from '5:34 a.m. UTC'; CT Insider counted 'more than 1,800 complaints' on Downdetector at one point; 'Sony has not explained what caused either outage' and has not confirmed that GTA 6 traffic caused them. The Daily Beast and Newsweek also covered the 18 November outage (not read). Other reports give up to 8,400 US Downdetector reports (search result only)."
+      "source_note": "TechRepublic (staff), 19 November 2026: on 18 November 'Users reported failed sign-ins and connection problems' (IsDown logged a 32-minute disruption); on 19 November IsDown recorded about 24 minutes of degraded Gaming and Social services from '5:34 a.m. UTC'; CT Insider counted 'more than 1,800 complaints' on Downdetector at one point; 'Sony has not explained what caused either outage' and has not confirmed that GTA 6 traffic caused them. The Daily Beast and Newsweek also covered the 18 November outage (not read). Other reports give up to 8,400 US Downdetector reports (search result only).",
+      "review_decision": {
+        "choice": "yes",
+        "decided_at": "2026-11-29T19:19:50.385Z"
+      }
     }
   ],
   "excluded": [
