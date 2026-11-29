@@ -3,13 +3,7 @@ import { getImage } from 'astro:assets';
 import ogDefault from '../assets/og-default.png';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
-import {
-  ADSENSE_ACCOUNT,
-  ADSENSE_CLIENT,
-  SITE_NAME,
-  UMAMI_WEBSITE_ID,
-  WEBMCP_ORIGIN_TRIAL,
-} from '../data/site.js';
+import { SITE_NAME, UMAMI_WEBSITE_ID, WEBMCP_ORIGIN_TRIAL } from '../data/site.js';
 import {
   DEFAULT_IMAGE_ALT,
   SOCIAL_WIDTH,
@@ -77,7 +71,6 @@ const schema = structuredData({
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta name="theme-color" content="#140a1f" />
-    <meta name="google-adsense-account" content={ADSENSE_ACCOUNT} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:locale" content="en_GB" />
@@ -108,19 +101,6 @@ const schema = structuredData({
         data-performance="true"
       />
     )}
-    {/* Real ads on the apex only: staging and local visits never load them (Andrei, 2026-11-15). */}
-    {ADSENSE_CLIENT && <script is:inline data-host={site.hostname} data-client={ADSENSE_CLIENT}>
-      {
-        const { host, client } = document.currentScript.dataset;
-        if (location.hostname === host) {
-          const s = document.createElement('script');
-          s.async = true;
-          s.crossOrigin = 'anonymous';
-          s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + client;
-          document.head.append(s);
-        }
-      }
-    </script>}
   </head>
   <body>
     <a class="skip" href="#main">
