@@ -8,6 +8,7 @@
 - Scope `v1` means milestone v1.0 (the launch-week site). Scope `v2` means later. "Out of Scope" means not planned.
 - The site-version labels in the phase names (site v1, v2, v3) are build stages. They are not requirement scopes.
 - `[x]` means complete: built, verified and committed. The evidence follows each line. Commit hashes are short.
+- "Closed" means not done: the requirement closed with the project on 2026-11-29.
 - A source tag such as `REQ-card-pages` points to an entry in `.planning/intel/requirements.md`. That folder is local (a GSD runtime folder, gitignored): `/gsd-ingest-docs` rebuilds it from `docs/superpowers/` and `docs/PROMOTION.md`.
 - "Unverified" means the intel, the code and the git log cannot show it.
 - Dates of merged PRs are UTC merge dates from `gh pr list` (2026-11-15). Open issues are not repeated here. See #19 and #24.
@@ -25,7 +26,7 @@
 - [x] **CONT-02**: The live set follows the content rules: Andrei's picks, no Rockstar material, nothing sexually explicit, none of the excluded topics. Source: `REQ-content-rules`. Evidence: PR #3 holds `sex-2` and `durian-condom` (f6f3fc3); PR #5 replaces Rockstar art in 24 card images (a21ce3c); PR #16 archives the MatPat card as drop (1306775).
 - [x] **CONT-03**: Every find stays in the research archive, and a world-event rule picks the highlights. Evidence: PR #8 (1e5a777 to 528ede2, 2026-11-14): research pass 3 with a 291-event archive, and 63 pass-2 cards below the rule moved to the archive.
 - [x] **CONT-04**: One `research/candidates.json` holds every find with tags and a status. `npm run cards` makes `src/content/cards/` and `src/assets/cards/` match it, and a guard test fails on a mismatch. Source: `REQ-single-candidates-file`. Evidence: 383 candidates (97 launch, 3 hold, 283 drop) and 97 card files, checked 2026-11-15; 007370d, 1e3f1e7, 77474e9, 0c89808 (PR #21 landed on `develop` by rebase on 2026-11-15; GitHub shows it CLOSED after a 502); `src/__tests__/content.test.js`.
-- [ ] **CONT-05**: The held card `gta5-farewell-drive` goes live on 2026-11-18: set `status: "launch"` in the JSON, run `npm run cards`, release to `main`. Source: design spec Content rules; `deploy/README.md`. State checked 2026-11-15: `status: "hold"`, `timeline_date: 2026-11-18`.
+- [x] **CONT-05**: The held card `gta5-farewell-drive` goes live. It went live with the final update on 2026-11-29, not on 2026-11-18. A public-domain photo replaced its X screenshot, which showed Rockstar material. Evidence: commit "content: release the last three held cards" (2026-11-29).
 - [x] **CONT-06**: After the image follow-up completes, staging and production serve the verified, sorted selection and applied review feedback. Completion requires checking both live environments. Source: Andrei's three-goal order, 2026-11-17; `.planning/ROADMAP.md` Current execution order. Completed 2026-11-17 through PRs #29 and #30. Both live selections and all 206 page/image pairs are verified; see `.planning/verification/2026-11-17-release.md`.
 
 ### Site
@@ -36,7 +37,7 @@
 - [x] **SITE-04**: A push to `develop` deploys staging, and a push to `main` deploys production. The site runs as an nginx image on Docker Swarm with its own Cloudflare Tunnel per stack, and CI pins the image. Evidence: a465b6c, PR #1, PR #6; `.github/workflows/build.yml`; `deploy/README.md`.
 - [x] **SITE-05**: `www.beforegta6.wtf` redirects to the bare domain with a 301. Evidence: PR #7 (1142054, 2026-11-14); `deploy/README.md` step 6.
 - [x] **SITE-06**: The footer names the operator and the takedown contact, and a privacy page exists. Evidence: 83a67c9; e2e "the footer names the operator, the contact and the privacy page".
-- [ ] **SITE-07**: A contact page sends messages through Formspark, with Turnstile and a honeypot. The takedown e-mail stays on the site. The form is a declarative WebMCP tool, and the visitor still clicks Send (website standard GEO-08). Evidence: `e2e/contact.spec.js`, `e2e/webmcp.spec.js`.
+- [x] **SITE-07**: A contact page sends messages through Formspark, with Turnstile and a honeypot. The takedown e-mail stays on the site. The form is a declarative WebMCP tool, and the visitor still clicks Send (website standard GEO-08). Evidence: `e2e/contact.spec.js`, `e2e/webmcp.spec.js`; production `/contact/` answered 200 on 2026-11-29.
 - [x] **A11Y-01**: Pages pass axe, do not scroll sideways at 320 px, have a skip link and read in full without JavaScript. Evidence: f8ec84b; `e2e/site.spec.js` (axe, 320 px, skip link and no-JS tests).
 - [x] **MEAS-01**: Umami counts page views on the apex only, with no cookies and no consent banner. Evidence: PR #7 (1142054); `data-domains` in `src/layouts/Base.astro`.
 
@@ -52,20 +53,20 @@
 
 ### Ads and measurement
 
-- [x] **ADS-01**: The site proves ownership to AdSense with a meta tag and `ads.txt`. Evidence: PR #14 (b04c347), release PR #15 (2026-11-15 03:00).
-- [x] **ADS-02**: AdSense Auto ads: Google places the ads, the site has no ad slots of its own, the script loads on the apex only, and the site shows no ads and no placeholder before approval. Source: `REQ-adsense`, `REQ-one-ad-per-screen` (code part). Evidence: PR #17 (87fcd57), PR #20 (25eabbb), PR #23 (aa46e1f); e2e "the AdSense script loads on the apex only".
-- [ ] **ADS-03**: AdSense approves the site after launch. Andrei sets Auto ads to about one ad per screen and publishes the consent message for the EEA, UK and Switzerland. This work is external, in Andrei's AdSense account. Source: `REQ-adsense`, `REQ-one-ad-per-screen`. Status: Andrei confirmed AdSense is in review on 2026-11-16. The two settings remain unverified. Phase 6 records the state on 2026-11-22. The requirement stays open until Google approves.
+- [x] **ADS-01**: The site proves ownership to AdSense with a meta tag and `ads.txt`. Evidence: PR #14 (b04c347), release PR #15 (2026-11-15 03:00). Removed on 2026-11-29 (AdSense dropped).
+- [x] **ADS-02**: AdSense Auto ads: Google places the ads, the site has no ad slots of its own, the script loads on the apex only, and the site shows no ads and no placeholder before approval. Source: `REQ-adsense`, `REQ-one-ad-per-screen` (code part). Evidence: PR #17 (87fcd57), PR #20 (25eabbb), PR #23 (aa46e1f); e2e "the AdSense script loads on the apex only". Removed on 2026-11-29 (AdSense dropped).
+- **ADS-03** (closed 2026-11-29): AdSense approves the site after launch. AdSense refused the site for "Low value content" on 2026-11-29, and Andrei dropped AdSense the same day. Source: `REQ-adsense`, `REQ-one-ad-per-screen`.
 - [x] **MEAS-02**: Umami counts Web Vitals and loads async, so a stalled Umami cannot block the site. Evidence: PR #10 (218e281, a8cde0d; 2026-11-15 03:09); e2e "the countdown runs while the Umami script never answers".
-- [ ] **MEAS-03**: The privacy page states what Umami records, the legal basis and the retention, and a button stops Umami for the browser. Evidence: `e2e/privacy.spec.js`.
+- [x] **MEAS-03**: The privacy page states what Umami records, the legal basis and the retention, and a button stops Umami for the browser. Evidence: `e2e/privacy.spec.js`; production `/privacy/` showed the "Stop counting my visits" button on 2026-11-29.
 - [x] **PERF-01**: nginx sends `CDN-Cache-Control: max-age=300, stale-if-error=86400` for the HTML. Evidence: ba37c03 (PR #20). The Cloudflare rule that uses it is PROMO-01.
 
 ### Launch week
 
 - [x] **PROMO-01**: The Cloudflare Cache Rule `HTML at the edge` is active for the apex. Two production requests returned `cf-cache-status: HIT` and `age: 290` on 2026-11-16. Tiered Cache uses Automatic Upper Tiers. Always Online is off. Evidence: `deploy/README.md`, step 8.
 - [x] **PROMO-02**: Production card pages serve the share control and its share-sheet or clipboard script. The control stays hidden without JavaScript. Source: `REQ-card-pages` (share part). Evidence: PR #22 (1ae4c79), release PR #18, and production markup plus script verified on 2026-11-16.
-- [ ] **PROMO-03**: After the launch moment on 2026-11-19, the line "And we got GTA 6 before The Winds of Winter." shows under the title. Source: `REQ-countdown` (second part). Built in PR #22 (1ae4c79) with the e2e test "shows after the launch, with the flipped title". The live check happens on 2026-11-19.
-- [ ] **PROMO-04**: Prepare unique social-media drafts and assets after CONT-06 is verified in production. Andrei publishes every post himself. The assistant sends no posts, replies, or moderator messages. Draft preparation is complete. Manual publication started with the verified [X post](https://x.com/elfensky/status/2122730891772391740) on 17 November 2026. Further promotion remains in progress. Use `docs/PROMOTION.md` for the channels, limits, and stop rules. Source: Andrei's latest clarification, 2026-11-17.
-- [ ] **PROMO-05**: On 2026-11-22 Andrei reads Umami referrers per channel and records the result.
+- [x] **PROMO-03**: After the launch moment on 2026-11-19, the line "And we got GTA 6 before The Winds of Winter." shows under the title. Source: `REQ-countdown` (second part). Built in PR #22 (1ae4c79) with the e2e test "shows after the launch, with the flipped title". Production `/` showed the line on 2026-11-29.
+- **PROMO-04** (closed 2026-11-29): Prepare unique promotion drafts and assets, and support Andrei's manual publication. Andrei published the [X post](https://x.com/elfensky/status/2122730891772391740) on 17 November and the [TikTok video](https://www.tiktok.com/@elfensky/video/7709427620697378070) on 18 November. Four moderator requests were sent without prior draft approval; no moderator approval is recorded (`docs/promotion/2026-11-17-moderator-messages.md`).
+- **PROMO-05** (closed 2026-11-29): On 2026-11-22 Andrei reads Umami referrers per channel and records the result. No referrer read is on record.
 
 ### Candidate review
 
@@ -87,7 +88,7 @@
 Deferred. Tracked, not in the current roadmap.
 
 - **VOTE-01**: Visitors can like or dislike a card. Proposal only, not designed: a small API service in the same stack, one table (`card_id`, `up`, `down`) in the production Postgres, anonymous votes, and a rate limit per hashed IP. The site stays static and fetches the counts. Source: `REQ-non-goals-launch`.
-- **HOLD-01**: The held cards `sex-2` and `durian-condom` go live after AdSense approves the site (Andrei, 2026-11-13). Both are `status: "hold"` in the JSON (checked 2026-11-15). This depends on ADS-03.
+- **HOLD-01**: The held cards `sex-2` and `durian-condom` go live after AdSense approves the site (Andrei, 2026-11-13). Both went live on 2026-11-29, after Andrei dropped AdSense. Evidence: commit "content: release the last three held cards" (2026-11-29).
 
 ## Out of Scope
 
@@ -134,12 +135,12 @@ Each v1 requirement maps to exactly one phase.
 | PERF-01 | Phase 5 | Complete (2026-11-15) |
 | PROMO-01 | Phase 6 | Complete (2026-11-16) |
 | PROMO-02 | Phase 6 | Complete (2026-11-16) |
-| PROMO-03 | Phase 6 | In progress (built; live check on 2026-11-19) |
-| PROMO-04 | Phase 6 | Publication started: X post verified on 2026-11-17. Andrei owns further posts. r/gaming remains closed. |
-| PROMO-05 | Phase 6 | Pending (2026-11-22) |
-| CONT-05 | Phase 6 | Pending (2026-11-18) |
+| PROMO-03 | Phase 6 | Complete (2026-11-29; live check) |
+| PROMO-04 | Phase 6 | Closed (2026-11-29) |
+| PROMO-05 | Phase 6 | Closed (2026-11-29) |
+| CONT-05 | Phase 6 | Complete (2026-11-29) |
 | CONT-06 | Phase 6 | Complete (2026-11-17; both environments verified) |
-| ADS-03 | Phase 6 | Pending (AdSense in review) |
+| ADS-03 | Phase 6 | Closed (2026-11-29; AdSense dropped) |
 | REV-01 | Phase 7 | Complete (2026-11-16) |
 | REV-02 | Phase 7 | Complete (2026-11-16) |
 | REV-03 | Phase 7 | Complete (2026-11-16) |
@@ -148,14 +149,14 @@ Each v1 requirement maps to exactly one phase.
 | REV-06 | Phase 7 | Complete (2026-11-17; PRs #29, #30) |
 | REV-07 | Phase 7 | Complete (2026-11-17; PRs #29, #30) |
 | DEPLOY-01 | Phase 8 | Complete (2026-11-16) |
-| SITE-07 | No phase (contact-form plan, 2026-11-17) | Implemented locally |
-| MEAS-03 | No phase (contact-form plan, 2026-11-17) | Implemented locally |
+| SITE-07 | No phase (contact-form plan, 2026-11-17) | Complete (2026-11-29; live check) |
+| MEAS-03 | No phase (contact-form plan, 2026-11-17) | Complete (2026-11-29; live check) |
 
 **Coverage:**
 - v1 requirements: 42 total
-- Complete: 35
-- Implemented locally: 2 (SITE-07, MEAS-03)
-- Open: 5 (Phase 6)
+- Complete: 39
+- Closed: 3 (ADS-03, PROMO-04, PROMO-05)
+- Open: 0
 - Mapped to phases: 40
 - Unmapped: 2 (`docs/superpowers/plans/2026-11-17-contact-form.md`)
 
@@ -180,6 +181,6 @@ Every entry of `.planning/intel/requirements.md` maps to at least one requiremen
 
 ---
 *Requirements defined: 2026-11-15*
-*Last updated: 2026-11-17 with verified production (CONT-06) and Andrei's drafts-only instruction for the assistant (PROMO-04).*
+*Last updated: 2026-11-18 with verified production (CONT-06), manual public posting, the published TikTok video, and required draft approval for moderator messages (PROMO-04).*
 
 The media exceptions in `AGENTS.md` permit five specified replacements without documented reuse licences. Their actual copyright status remains recorded.

@@ -1,5 +1,5 @@
 ---
-title: "We got a Tesla designed with no steering wheel before GTA 6"
+title: "We got the Cybercab release before GTA 6"
 blurb: "Tesla unveiled the Cybercab, a robotaxi designed without a steering wheel or pedals, on 10 October 2024. Tesla said production began at Giga Texas on 22 April 2026."
 kind: "real-event"
 date: "2026-04-22"

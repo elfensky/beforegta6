@@ -160,8 +160,8 @@ for a year. So a card that must not be on the site leaves the collection complet
 and `npm run cards` moves the files:
 
 - **Hold or archive:** set `status` to `hold` or `drop`, then run `npm run cards`. The card file goes, and its image
-  moves to `research/images/`. `gta5-farewell-drive` waits until 2026-11-18. `sex-2` and `durian-condom` wait until
-  AdSense approves the site (Andrei, 2026-11-13).
+  moves to `research/images/`. The last three holds (`gta5-farewell-drive`, `sex-2`,
+  `durian-condom`) went live on 2026-11-29.
 - **Launch:** set `status: "launch"` and run `npm run cards`. It takes the image from `src/assets/cards/`, then from
   `research/images/`, else it fetches `image_url`. To replace an image, delete `<id>.*` in both folders first. Look at
   every image that the run lists as fetched before the merge (no Rockstar art). Four finds have no `image_url`
@@ -175,36 +175,13 @@ and `npm run cards` moves the files:
 
 ## AdSense
 
-Andrei's AdSense account `pub-4995099892738113` started as a hosted AdSense for YouTube account. On 2026-11-15 it was
-upgraded at `adsense.google.com/start`, with `beforegta6.wtf` as its site. AdSense allows one account per publisher, so
-never create a second one. The site proves ownership with the `google-adsense-account` meta tag (`ADSENSE_ACCOUNT` in
-`src/data/site.js`), and `public/ads.txt` names the account as a direct seller. Neither loads Google code.
+AdSense refused the site for "Low value content" on 2026-11-29, and Andrei dropped AdSense the same day. The site loads
+no Google ad code, has no `ads.txt`, and the privacy page has no Ads section. The design is in
+`docs/superpowers/specs/2026-11-29-final-update-and-close-design.md`.
 
-The site loads AdSense Auto ads, and Google chooses where the ads go (Andrei, 2026-11-15). The site has no ad slots of
-its own. Ads appear once AdSense approves the site. Andrei confirmed that review remains pending on 2026-11-16.
-
-- **Apex only.** `ADSENSE_CLIENT` in `src/data/site.js` turns the loader in `src/layouts/Base.astro` on. The loader
-  adds Google's script only when the host is `beforegta6.wtf`, so staging and local visits never load real ads
-  (Andrei, 2026-11-15). The e2e test "the AdSense script loads on the apex only" holds both sides. Never click an ad on
-  any host: a click on your own ad is invalid traffic.
-- **CSP.** `deploy/nginx.conf` sends `object-src 'none'; base-uri 'none'; form-action 'self' https://submit-form.com
-  https://submitted.formspark.io; frame-ancestors 'none'`, with no `script-src` (Andrei, 2026-11-15). AdSense loads scripts from Google hosts, and Google publishes no host
-  allowlist. Google's own policy ([AdSense Help: Content Security Policy](https://support.google.com/adsense/answer/16283098))
-  needs a per-request nonce, and that nonce would stop the HTML edge cache (step 8). On this static site it would also
-  protect little: nginx would stamp the nonce into every `<script` tag, an injected one too.
-- **Hover images.** `.google-auto-placed` in `src/styles/global.css` keeps a row's hover image under an in-page ad.
-  Google does not document that class, so check it on the live site once ads show.
-
-In the AdSense dashboard (Andrei):
-
-1. Ads → By site → `beforegta6.wtf`: turn on Auto ads. Look at the placements in the preview. If an in-page ad breaks
-   the line timeline, add `.timeline` as an excluded area. Set the density to about one ad per screen (Andrei,
-   2026-11-13).
-2. Privacy & messaging: create and publish the consent message for the EEA, the UK and Switzerland. The privacy page
-   tells visitors that this message comes first.
-
-After each release, check the browser console on `beforegta6.wtf` for CSP violations, with the ad requests blocked
-(never click an ad). Only the apex loads Google's script, so staging cannot show a violation that the ads cause.
+In the AdSense dashboard (Andrei): remove `beforegta6.wtf` from Sites, and its consent message from Privacy & messaging.
+Keep the account `pub-4995099892738113`. It started as a hosted AdSense for YouTube account, and AdSense allows one
+account per publisher, so never create a second one.
 
 ## Contact form
 

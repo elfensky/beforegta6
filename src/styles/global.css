@@ -284,7 +284,7 @@ main,
 }
 /* The line timeline: one row per event. Below 960 px the line runs at the left edge, and a row holds the date and the
    day count, then the title. From 960 px the line runs down the centre: date left of it, title and day count right.
-   Each row and each year heading draws its own piece of the line, so milestones and ads pause it. */
+   Each row and each year heading draws its own piece of the line, so milestones pause it. */
 .year,
 .timeline {
   max-width: 56rem;
@@ -375,12 +375,6 @@ main,
 .milestone {
   position: relative;
   margin-block: 0.6rem;
-}
-/* Ads stack above a row's hover image, so the image never covers an ad (AdSense). Milestones go under the image.
-   shortcut: .google-auto-placed is Google's undocumented in-page Auto ads box; check it on the live site once ads serve. */
-.google-auto-placed {
-  position: relative;
-  z-index: 4;
 }
 .milestone {
   padding: 0.75rem 1rem;
