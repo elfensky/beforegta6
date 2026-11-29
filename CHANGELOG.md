@@ -6,7 +6,8 @@ The final release. The project is closed, and the site stays online as a finishe
 
 - Remove AdSense: no Google ad code, no `google-adsense-account` meta tag, no `ads.txt`, and no Ads section on the privacy page.
 - Release the last three held cards: `gta5-farewell-drive`, `sex-2` and `durian-condom`. The farewell drive gets a public-domain photo in place of a screenshot with Rockstar material.
-- Add the last post-launch cards.
+- Add ten post-launch cards, from the PlayStation launch record to the first Xbox 100% run, and the Nauru renaming card.
+- Drop the Benny the Bull card, and rename the Tesla card to "We got the Cybercab release before GTA 6".
 
 ## [0.0.4] - 2026-11-23
 

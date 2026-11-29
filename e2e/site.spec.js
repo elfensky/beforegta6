@@ -112,7 +112,8 @@ test('the countdown runs while the Umami script never answers', async ({ page })
 test('the order toggle switches between newest and oldest first', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('.year h2').first()).toHaveText('2026');
-  await expect(page.getByRole('link', { name: 'Lines' })).toHaveCount(0);
+  // exact: a card title such as "follows power lines" must not count as the old Lines toggle.
+  await expect(page.getByRole('link', { name: 'Lines', exact: true })).toHaveCount(0);
   await page.getByRole('link', { name: 'Oldest first' }).click();
   await expect(page).toHaveURL('/oldest/');
   await expect(page.locator('.year h2').first()).toHaveText('2013');
