@@ -1,12 +1,12 @@
 import { expect, test } from '@playwright/test';
-import { CONTACT_SUBJECTS, FORMSPARK_FORM_ID } from '../src/data/site.js';
+import { CONTACT_SUBJECTS, FORMSPARK_FORM_ID, TURNSTILE_SITE_KEY } from '../src/data/site.js';
 
 // CI must not depend on Cloudflare: the Turnstile widget never loads in these tests.
 test.beforeEach(async ({ page }) => {
   await page.route('**/challenges.cloudflare.com/**', (route) => route.abort());
 });
 
-test('the form posts to Formspark with the redirect and no appended fields', async ({
+test('the form posts to Formspark with both redirects, no appended fields and its bot checks', async ({
   page,
   baseURL,
 }) => {
@@ -17,6 +17,10 @@ test('the form posts to Formspark with the redirect and no appended fields', asy
   await expect(form.locator('input[name="_append"]')).toHaveValue('false');
   // The script points the redirect at the current origin, so staging returns to staging.
   await expect(form.locator('input[name="_redirect"]')).toHaveValue(`${baseURL}/contact/sent/`);
+  // Without _error, a message Formspark refuses inherits _redirect and reads as sent (probe, 2026-12-02).
+  await expect(form.locator('input[name="_error"]')).toHaveValue(`${baseURL}/contact/error/`);
+  await expect(form.locator('input[name="gender"]')).toHaveCount(1);
+  await expect(form.locator('.cf-turnstile')).toHaveAttribute('data-sitekey', TURNSTILE_SITE_KEY);
 });
 
 test('the subject list holds the five subjects in order', async ({ page }) => {
@@ -63,6 +67,7 @@ test('a send without the bot check keeps the visitor on the page and gives the a
   await expect(page).toHaveURL('/contact/');
   const alert = page.getByRole('alert');
   await expect(alert).toBeFocused();
+  await expect(alert).toContainText('The bot check has not finished, so the form did not send');
   await expect(alert.getByRole('link', { name: 'takedown@lav.ren' })).toBeVisible();
   await expect(page.getByLabel('Message')).toHaveValue('Please remove my meme.');
   await expect(alert).toContainText('and write to takedown@lav.ren.');

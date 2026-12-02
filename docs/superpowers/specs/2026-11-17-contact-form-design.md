@@ -15,7 +15,7 @@ Umami in full and describe the new form.
   - Takedown request
   - Privacy request
   - Something else
-- A "Message sent" page at `/contact/sent/`.
+- A "Message sent" page at `/contact/sent/`, and a "Message not sent" page at `/contact/error/`.
 - A footer link to `/contact/`.
 - A privacy page that states what Umami records, the legal basis, the retention, and an opt-out button. It also names
   Formspark and Cloudflare Turnstile as recipients of form data.
@@ -55,18 +55,22 @@ HookForms is out: it has no web UI (vault `hookforms.md`).
 
 - Fields: `email` (required; Formspark uses it as Reply-To), `subject` (required select), `link` (optional URL),
   `message` (required). No name field: data minimisation.
-- Hidden fields: `_redirect` to `/contact/sent/` on the current origin, and `_append=false`.
+- Hidden fields: `_redirect` to `/contact/sent/` and `_error` to `/contact/error/` on the current origin, and
+  `_append=false`. Without `_error`, a message that Formspark refuses goes to `_redirect` and reads as sent
+  (probe on 2026-12-02: `302 https://beforegta6.wtf/contact/sent/` with no Turnstile token).
+- The Send button does nothing while the Turnstile token is empty, and an alert says why. A refused POST reloads the
+  page and loses what the visitor typed (WCAG 3.3.7).
 - Honeypot field `gender`: off screen, `tabindex="-1"`, `aria-hidden`, `autocomplete="off"`. The same name goes in
   the Formspark form settings.
 - Turnstile widget in Managed mode on `beforegta6.wtf` and `staging.beforegta6.wtf`. Its secret goes in Formspark.
 - The Umami opt-out sets `localStorage['umami.disabled']`, the flag the deployed tracker reads. The button stays
   hidden without JavaScript.
-- `/contact/sent/` is `noindex` and stays out of the sitemap and `llms.txt`. `/contact/` goes in both.
+- `/contact/sent/` and `/contact/error/` are `noindex` and stay out of the sitemap and `llms.txt`. `/contact/` goes in both.
 
 ## Builder's calls
 
-- `_redirect` holds the production URL in the HTML. A small script changes it to the current origin, so a staging
-  submission returns to staging.
+- `_redirect` and `_error` hold production URLs in the HTML. A small script changes them to the current origin, so
+  a staging submission returns to staging.
 - e2e tests block `challenges.cloudflare.com`, so CI does not depend on Cloudflare.
 - Until Andrei supplies them, the Formspark form ID and the Turnstile site key are placeholders. Cloudflare's public
   test site key (`1x00000000000000000000AA`) stands in for the real key.

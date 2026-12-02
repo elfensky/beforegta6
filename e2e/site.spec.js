@@ -40,6 +40,7 @@ for (const route of [
   '/privacy/',
   '/contact/',
   '/contact/sent/',
+  '/contact/error/',
   '/does-not-exist/',
 ]) {
   test(`axe finds no violations on ${route}`, async ({ page }) => {

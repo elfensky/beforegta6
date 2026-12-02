@@ -119,8 +119,10 @@ test('404 pages stay out of structured search data', async ({ page }) => {
   await expect(page.locator('script[type="application/ld+json"]')).toHaveCount(0);
 });
 
-test('the sent page is noindex', async ({ page }) => {
-  const response = await page.goto('/contact/sent/');
-  expect(response?.ok()).toBe(true);
-  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex');
-});
+for (const route of ['/contact/sent/', '/contact/error/']) {
+  test(`${route} is noindex`, async ({ page }) => {
+    const response = await page.goto(route);
+    expect(response?.ok()).toBe(true);
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex');
+  });
+}
