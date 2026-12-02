@@ -34,8 +34,10 @@ import {
       toolname="send_message"
       tooldescription="Send a message to beforegta6.wtf: suggest a card, report a wrong date or link, ask for a takedown, or make a privacy request. The visitor checks the form and clicks Send."
     >
-      {/* src/scripts/contact.js points this at the current origin, so staging returns to staging. */}
+      {/* src/scripts/contact.js points both at the current origin, so staging returns to staging. */}
       <input type="hidden" name="_redirect" value={`${SITE_URL}/contact/sent/`} />
+      {/* Without it, a message Formspark refuses (no bot-check token) goes to _redirect and reads as sent. */}
+      <input type="hidden" name="_error" value={`${SITE_URL}/contact/error/`} />
       {/* Without it, Formspark copies every field into the redirect URL: browser history, logs and Umami. */}
       <input type="hidden" name="_append" value="false" />
       <label for="contact-subject">Subject</label>
@@ -73,9 +75,10 @@ import {
       <div class="cf-turnstile" data-sitekey={TURNSTILE_SITE_KEY} data-theme="dark"></div>
       <button type="submit">Send</button>
     </form>
-    {/* src/scripts/contact.js shows this when the bot check did not load, so the message is not lost. */}
+    {/* src/scripts/contact.js shows this while the bot check has no token, so the message is not lost. */}
     <p id="contact-alert" role="alert" tabindex="-1" hidden>
-      The bot check did not load, so the form cannot send your message. Copy it, and write to{' '}
+      The bot check has not finished, so the form did not send your message. Complete the bot check,
+      then click Send. If the bot check does not load, copy your message and write to{' '}
       <a href={`mailto:${TAKEDOWN_EMAIL}`}>{TAKEDOWN_EMAIL}</a>.
     </p>
     <p>
