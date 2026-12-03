@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import { TAKEDOWN_EMAIL } from '../../data/site.js';
+---
+
+<Base
+  title="Message not sent · beforegta6.wtf"
+  description="Formspark refused the message, so it did not reach beforegta6.wtf."
+  path="/contact/error/"
+  noindex
+>
+  <h1 class="page-title">Message not sent</h1>
+  <p class="lead">
+    Formspark refused your message, so it did not reach us. The usual cause is a bot check that did
+    not finish. <a href="/contact/">Try the form again</a>, or write to{' '}
+    <a href={`mailto:${TAKEDOWN_EMAIL}`}>{TAKEDOWN_EMAIL}</a>.
+  </p>
+</Base>
