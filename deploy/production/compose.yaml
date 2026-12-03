@@ -32,7 +32,7 @@ services:
   web:
     # Rewritten by CI to :sha-<commit> — see the header. `sha-unpinned`
     # does not exist on purpose: nothing deploys until the first CI bump.
-    image: ghcr.io/elfensky/beforegta6:sha-81079c6240bcbdaed71c94f322debf8d73619cad
+    image: ghcr.io/elfensky/beforegta6:sha-f83d9632572c2c71abd14fc49437d3efb46e0f1b
     networks: [internal]
     # Stateless nginx serving baked-in files: scale freely. Healthcheck is
     # in the image, so start-first gates the rollout on real health.
