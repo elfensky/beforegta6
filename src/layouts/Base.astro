@@ -90,15 +90,15 @@ const schema = structuredData({
     <meta name="twitter:image:alt" content={image.alt} />
     {!noindex && <script is:inline type="application/ld+json" set:html={serializeJsonLd(schema)} />}
     {/* Cookieless page views and Web Vitals. Never add Umami's recorder.js: it is session replay and heatmaps. */}
+    {/* The loader adds Umami only when the browser sends neither Global Privacy Control nor Do Not Track. */}
     {/* async, not defer: a deferred tag that never loads holds back the site's own module scripts. */}
     {UMAMI_WEBSITE_ID && (
       <script
         is:inline
         async
-        src="https://umami.lav.ren/script.js"
+        src="/js/analytics-loader.js"
         data-website-id={UMAMI_WEBSITE_ID}
         data-domains={site.hostname}
-        data-performance="true"
       />
     )}
   </head>
