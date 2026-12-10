@@ -58,6 +58,7 @@
 - **ADS-03** (closed 2026-11-29): AdSense approves the site after launch. AdSense refused the site for "Low value content" on 2026-11-29, and Andrei dropped AdSense the same day. Source: `REQ-adsense`, `REQ-one-ad-per-screen`.
 - [x] **MEAS-02**: Umami counts Web Vitals and loads async, so a stalled Umami cannot block the site. Evidence: PR #10 (218e281, a8cde0d; 2026-11-15 03:09); e2e "the countdown runs while the Umami script never answers".
 - [x] **MEAS-03**: The privacy page states what Umami records, the legal basis and the retention, and a button stops Umami for the browser. Evidence: `e2e/privacy.spec.js`; production `/privacy/` showed the "Stop counting my visits" button on 2026-11-29.
+- [x] **MEAS-04**: With Global Privacy Control or Do Not Track set, Umami does not load (analytics standard r2.1, decision 7). Evidence: `public/js/analytics-loader.js`; e2e "Global Privacy Control keeps Umami from loading" and "Do Not Track keeps Umami from loading".
 - [x] **PERF-01**: nginx sends `CDN-Cache-Control: max-age=300, stale-if-error=86400` for the HTML. Evidence: ba37c03 (PR #20). The Cloudflare rule that uses it is PROMO-01.
 
 ### Launch week
