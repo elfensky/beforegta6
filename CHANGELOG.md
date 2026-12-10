@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.1.1] - 2026-12-10
+
+- Honour Global Privacy Control and Do Not Track: with either signal set, Umami does not load. A loader script makes the check before any analytics code runs, and the privacy page says so.
+- Show "not sent" on the contact page when Formspark refuses a message.
+
 ## [0.1.0] - 2026-11-29
 
 The final release. The project is closed, and the site stays online as a finished archive.
