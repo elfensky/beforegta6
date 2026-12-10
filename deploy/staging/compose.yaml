@@ -30,7 +30,7 @@ services:
   web:
     # Rewritten by CI to :sha-<commit> — see the header. `sha-unpinned`
     # does not exist on purpose: nothing deploys until the first CI bump.
-    image: ghcr.io/elfensky/beforegta6:sha-f7d775d7ef1f9af356512f5bcefb3bc6069dd6c1
+    image: ghcr.io/elfensky/beforegta6:sha-75336def0956dc1bf33162ad120e555b08004911
     networks: [internal]
     deploy:
       replicas: 2
