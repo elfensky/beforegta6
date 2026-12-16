@@ -79,7 +79,7 @@ Done on 2026-11-13:
    - `beforegta6` on `production01`: branch `deploy/production` since 2026-11-16, `deploy/production/compose.yaml`.
      [drunikbe/infra#75](https://github.com/drunikbe/infra/pull/75) adds it to the `arcane_gitops_syncs` list in
      `vars/arcane-gitops-syncs.yml`, so a rebuild of production01 recreates it.
-5. **Mail.** The address `takedown@lav.ren` (footer, privacy page, security.txt).
+5. **Mail.** Use `takedown@lav.ren` for removal requests and `security@drunik.be` for security reports.
 
 Done on 2026-11-14:
 
