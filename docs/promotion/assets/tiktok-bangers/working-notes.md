@@ -5,7 +5,7 @@
 - A bounded Nowledge MCP search used `beforegta6 final TikTok Remotion recorded voice meme became homework exact approval`, normal mode, default strict space, no label filter. Rank 1: `1b6cc669-6f08-46b8-9c84-671a71ef2456`, production approval, score 0.99. Rank 2: `10acabd6-20eb-45e0-9c5b-ce42e4069ed9`, final attempt and keep-live decision, score 0.8165. Rank 3: `fef0bcc3-06e8-479c-9e3b-1d1e4d92450f`, prior metadata release, score 0.5791. The third result did not affect production. The graph was omitted because matching strict-space enforcement was not established.
 - The first yt-dlp media format returned HTTP 403. The HLS format pair `270+234` succeeded. The downloaded 650–680 second excerpt is retained. No browser cookies or sign-ins were used.
 - Direct inspection places the selected flip around 11:12, later than the inherited approximate timestamp. The new edit starts at source 672.1 seconds.
-- Remotion 4.0.544 is pinned. An assumed font-package version was unavailable. The resolved available Fontsource packages are pinned at 5.3.0.
+- Remotion 4.0.552 is pinned (4.0.544 until 2026-12-29). An assumed font-package version was unavailable. The resolved available Fontsource packages are pinned at 5.3.0.
 - Repeated browser startup and then a three-page render produced intermittent “Visited http://localhost:3000/index.html but got no response” errors. A retained browser instance rendered all seven later stills. The export uses one page to remove concurrent navigation from that path.
 - The opening crop shifts when Tesla's source camera changes. This keeps the car nearer the centre and away from TikTok's right-side controls.
 - The first-draft screenshot-height defect is prevented by an asserted 1080 × 10800 capture and a scroll clamp.
